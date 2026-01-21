@@ -1,0 +1,26 @@
+.container {
+  padding: 30px;
+}
+
+.department-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.department-card {
+  background-color: #f1f8ff;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 6px solid #1976d2;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.department-card h3 {
+  margin-bottom: 8px;
+  color: #1976d2;
+}
+
+.department-card p {
+  color: #444;
+}
